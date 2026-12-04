@@ -1,0 +1,6 @@
+#node
+1.当后端功能很繁杂时 用原生node开发效率很低
+
+#koa express hono fastify nestjs
+框架:只是在原生的nodejs基础上封装了一些常用功能 
+
