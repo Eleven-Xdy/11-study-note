@@ -14,7 +14,7 @@ function App() {
     const endPoint = 'https://api.deepseek.com/chat/completions'
     const headers = {
       'Content-Type': 'application/json',
-      'Authorization': `Bearer sk-ce65389e618c44fb8900d87bb34efd30`,
+      'Authorization': `Bearer `,
     }
     const response = await fetch(endPoint, {
       method: 'POST',
