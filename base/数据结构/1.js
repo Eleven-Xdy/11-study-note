@@ -12,11 +12,11 @@
     //console.log(arr[0]);
 
     arr.push(undefined)  //往数组尾部添加一个元素
+   arr.pop()  //删除数组尾部的元素
+
     arr.unshift('hello')  //往数组头部添加一个元素
-
     arr.shift()  //删除数组头部的元素
-    arr.pop()  //删除数组尾部的元素
-
+    
     console.log(arr);
 
     
